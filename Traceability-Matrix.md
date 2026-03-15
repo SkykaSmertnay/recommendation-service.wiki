@@ -2,22 +2,19 @@
 
 | Requirement ID | Requirement | Related Issue(s) | Branch / PR |
 |---|---|---|---|
-| FR-1 | Static recommendations | Issue for static recommendation logic | develop / PR for static rules |
-| FR-2 | Dynamic recommendations | Issue for dynamic rule creation | develop2 / PR for dynamic rules |
-| FR-3 | Get recommendations by user ID | Issue for recommendation endpoint | develop / PR for recommendation endpoint |
-| FR-4 | Get recommendations by username in Telegram bot | Issue for Telegram bot command | develop2 / PR for Telegram bot |
-| FR-5 | Delete dynamic rule | Issue for dynamic rule deletion | develop2 / PR for dynamic rules |
-| FR-6 | View dynamic rule statistics | Issue for rule statistics | develop2 / PR for rule stats |
-| FR-7 | Clear caches | Issue for cache management endpoint | develop2 / PR for management endpoints |
-| FR-8 | Get service info | Issue for service info endpoint | develop2 / PR for management endpoints |
-| NFR-1 | API response time / cache optimization | Issue for caching | develop2 / PR for caching |
-| NFR-2 | Error visibility | Common development / logging support | main project history |
-| NFR-3 | Maintainability | Issues for architecture split into controllers, services, repositories, rules | all implementation branches |
+| FR-1 | Static recommendations | #4, #7, #8, #9, #10, #11 | develop / related PR |
+| FR-2 | Dynamic recommendations | #14, #15, #16, #17 | develop2 / related PR |
+| FR-3 | Get recommendations by user_id | #1, #2, #3, #5, #10, #11, #12 | develop / related PR |
+| FR-4 | Get recommendations by username in Telegram bot | #20, #21 | develop2 / related PR |
+| FR-5 | Delete dynamic rule | #16 | develop2 / related PR |
+| FR-6 | View dynamic rule statistics | #22, #23 | develop2 / related PR |
+| FR-7 | Clear caches | #18, #24 | develop2 / related PR |
+| FR-8 | Get service info | #25 | develop2 / related PR |
+| NFR-1 | Documentation completeness | #26, #27, #28, #31 | develop3 / related PR |
+| NFR-2 | Code readability and maintainability | #29 | develop3 / related PR |
+| NFR-3 | Final verification of project compliance | #30 | develop3 / related PR |
 
 ## Notes
-Each requirement should be linked to one or more GitHub Issues from the project board.
-
-If possible, each Issue should additionally contain:
-- requirement ID in the title or description;
-- branch name where implementation was done;
-- link to the related Pull Request / Merge Request.
+- Each requirement is linked to one or more GitHub Issues from the project board.
+- Final documentation issues are grouped in the final project stage.
+- Branch and PR names can be уточнены according to the actual repository history.
