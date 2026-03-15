@@ -63,9 +63,9 @@ The diagram should include branches for:
 - static rule matched / not matched
 - dynamic rule matched / not matched
 - Telegram bot request / REST API request
-## Component Diagram
+## Activity Diagram
 <img width="395" height="871" alt="image" src="https://github.com/user-attachments/assets/70b4accc-7ea6-48f1-9236-4620c3064709" />
 
-## Activity Diagram
+## Component Diagram
 <img width="739" height="482" alt="image" src="https://github.com/user-attachments/assets/29a91d3b-7e66-4652-bb79-0e12b86def35" />
 
