@@ -63,3 +63,4 @@ The diagram should include branches for:
 - static rule matched / not matched
 - dynamic rule matched / not matched
 - Telegram bot request / REST API request
+<img width="395" height="871" alt="image" src="https://github.com/user-attachments/assets/70b4accc-7ea6-48f1-9236-4620c3064709" />
