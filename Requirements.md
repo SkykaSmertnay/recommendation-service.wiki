@@ -63,3 +63,5 @@ The use case diagram should include:
 - **External System**
   - Clear caches
   - Get service info
+<img width="590" height="432" alt="image" src="https://github.com/user-attachments/assets/049d48a5-27ff-4459-946e-13977f511658" />
+![alt](url)
